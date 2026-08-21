@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin-left: 200px;
+    background-image: url(./assets/images\ \(1\).jpg);
+    background-repeat: no-repeat;
+     background-size:cover ;
+    display: flex;
+   width: 50%;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   padding: 100px;
+    
+     
+   
+   
+}
+.main{
+    padding-top:30px ;
+    display: flex;
+   flex-direction: column;
+   justify-content: center;
+   text-align: center;
+   align-items: center;
+   width: 70%;
+   height: auto;
+   gap: 30px;
+background-color: ghostwhite;
+opacity: 0.5;
+border-radius:10px ;
+
+}
+
+.main-1 button{
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+   background-color: white;
+   font-size: 15px;
+   color:white;
+   background-color: black;
+}
+.main-1 button:hover{
+    cursor: pointer;
+}
+.main-1 input{
+     padding: 12px;
+     font-size: 12px;
+     border-radius: 20px;
+      font-size: 15px;
+     color: black;
+   
+     
+}
+.main-1 input::placeholder{
+    color: black;
+    border-color: blue;
+      font-style: italic;
+}
+.main-1 input:hover{
+    color: black;}
+   
+.deletebtn {
+   border: none;
+   font-size: 14px;
+   background-color: black;
+   color: white;
+   padding: 10px;
+   margin-top: 2px;
+}
+.deletebtn:hover{
+    cursor: pointer;
+}
+.editbtn{
+    border: none;
+   font-size: 14px;
+   background-color: black;
+   color: white;
+   padding: 10px;
+   margin-top: 2px; 
+}
+.editbtn:hover{
+    cursor: pointer;
+}
+span{
+    font-size: 20px;
+    color: black;
+    
+}
+.input{
+    padding: 8px;
+     font-size: 12px;
+     border-radius: 10px;
+      font-size: 15px;
+     color: black;
+}
+.savebtn{
+    border: none;
+   font-size: 14px;
+   background-color: black;
+   color: white;
+   padding: 10px;
+   margin: 8px;
+}
+.savebtn:hover{
+    cursor: pointer;
+}
+.todo-item {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.todo-item span {
+    flex: 1;
+}
+
+.todo-item .editbtn {
+    margin-left: 10px;
+}
+
+.todo-item .deletebtn {
+    margin-left: 5px;
+}
+
+
+
+    
+
+  
